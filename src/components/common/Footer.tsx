@@ -46,7 +46,7 @@ export function Footer(): JSX.Element {
             <span className="mx-2 text-white/20">|</span>
             주소 부산광역시 해운대구 센텀동로 71, 10층 1009호(우동, 벽산이센텀클래스원2차)
             <span className="mx-2 text-white/20">|</span>
-            통신판매번호 2024-서울용산-1282
+            통신판매번호 2026-인천남동구-1772호
           </div>
           <div>© {new Date().getFullYear()} Good to Great. All rights reserved.</div>
         </div>
