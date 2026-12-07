@@ -6,12 +6,12 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: '*',
-        allow: ['/', '/blog'],
+        allow: ['/', '/blog', '/llms.txt'],
         disallow: ['/admin', '/login', '/blog/new', '/blog/*/edit', '/api', '/uploads/'],
       },
       {
         userAgent: 'Yeti', // Naver
-        allow: ['/', '/blog'],
+        allow: ['/', '/blog', '/llms.txt'],
         disallow: ['/admin', '/login', '/blog/new', '/blog/*/edit', '/api'],
       },
     ],
